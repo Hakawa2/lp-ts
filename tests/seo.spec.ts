@@ -21,3 +21,28 @@ test("produção permite rastrear a página e os serviços sem JavaScript", asyn
   const sitemap = await request.get("/sitemap.xml");
   expect(await sitemap.text()).toContain("<loc>" + site + "</loc>");
 });
+
+test("ícone e cartão social estão disponíveis no HTML inicial", async ({ page, request }) => {
+  await page.goto("/");
+  const icon = await page.locator('link[rel="icon"]').getAttribute("href");
+  const image = await page.locator('meta[property="og:image"]').getAttribute("content");
+  await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", /Campinas e Sousas/);
+  await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute("content", "summary_large_image");
+  await expect(page.locator('meta[name="twitter:image"]')).toHaveAttribute("content", image!);
+  await expect(page.locator('meta[property="og:image:width"]')).toHaveAttribute("content", "1200");
+  await expect(page.locator('meta[property="og:image:height"]')).toHaveAttribute("content", "630");
+  for (const [path, mime, width, height] of [
+    [icon!, "image/png", 192, 192],
+    [new URL(image!).pathname, "image/jpeg", 1200, 630],
+  ] as const) {
+    const response = await request.get(path);
+    expect(response.headers()["content-type"]).toContain(mime);
+    const size = await page.evaluate(async src => {
+      const img = new Image();
+      img.src = src;
+      await img.decode();
+      return [img.naturalWidth, img.naturalHeight];
+    }, path);
+    expect(size).toEqual([width, height]);
+  }
+});
