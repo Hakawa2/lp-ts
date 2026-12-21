@@ -41,3 +41,7 @@ Identifique a recepção como estudo conceitual. Apresente o refeitório industr
 3. Valide primeiro o fluxo estático. Teste depois rolagem reversa, dispositivos móveis, teclado, falha do 3D e links externos interceptados. Confira o CTA em 360 × 640 e 390 × 844 antes de qualquer interação.
 4. Meça o build de produção. Mire até 300 KB na transferência inicial, incluindo até 80 KB de JS comprimido, mais até 3 MB para a experiência 3D. Registre ambiente, mediana e pior caso. Trate metas como metas até medir.
 5. Execute os comandos existentes de tipos, testes e build aplicáveis. Informe o que foi verificado e o que ficou pendente. Nunca declare a LP publicada ou aprovada com base apenas na revisão de código.
+
+## Fluxo Spec Kit
+
+Consulte a [constituição](.specify/memory/constitution.md) e o [índice SDD](README.md). Na branch feature/sdd, a funcionalidade inicial fica em specs/001-recepcao. Se o ponteiro local estiver ausente, use o comando do README para selecioná-la. Confira o diretório resolvido antes de alterar arquivos. Mantenha as decisões gerais em docs/ e os critérios e tarefas da entrega em specs/. Use $speckit-analyze antes da implementação. Evite alterar arquivos gerados do kit para adaptar regras de produto.
