@@ -8,8 +8,7 @@ const story = get(".story"),
   steps = get(".steps"),
   label = get(".skip b");
 const buttons = [...steps.querySelectorAll("button")];
-const poster = get(".poster"),
-  logo = get<HTMLImageElement>(".signature"),
+const logo = get<HTMLImageElement>(".signature"),
   plan = get(".plan"),
   outline = get(".outline");
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
@@ -37,7 +36,6 @@ function update() {
       .catch(fail);
   }
   const state = layers(scene ? p : Math.min(0.35, p));
-  poster.style.opacity = String(state.poster);
   logo.style.opacity = String(state.signature);
   outline.style.opacity = String(state.outline);
   outline.style.strokeDashoffset = String(state.dash);
@@ -46,7 +44,6 @@ function update() {
     b.setAttribute(
       "aria-current",
       String(
-        p > 0 &&
           p >= (i ? (stops[i - 1] + stops[i]) / 2 : 0) &&
           p < (stops[i + 1] ? (stops[i] + stops[i + 1]) / 2 : 2),
       ),
@@ -78,6 +75,7 @@ function configure() {
   const fits =
     hero.offsetHeight + get("header").offsetHeight <= innerHeight + 2;
   const enable = !failed && !saving && !reduced.matches && fits;
+  story.classList.toggle("static", !enable);
   if (active === enable) {
     schedule();
     return;
@@ -91,7 +89,7 @@ function configure() {
   if (!active) {
     scene?.dispose();
     scene = undefined;
-    for (const el of [poster, logo, outline, plan]) el.removeAttribute("style");
+    for (const el of [logo, outline, plan]) el.removeAttribute("style");
     if (y > 0) window.scrollTo(0, Math.max(0, y - oldDistance));
   } else {
     if (location.hash && location.hash !== "#inicio" && y > 0)

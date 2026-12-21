@@ -15,7 +15,7 @@ Usar a planta de 8 × 5,5 m com origem na quina esquerda do fundo. Para o desenh
 
 ## Estados alternativos
 
-- Se houver apenas PNG, dissolver para a planta sem deformar o logo. Manter pôster até o primeiro quadro pronto.
+- Se houver apenas PNG, dissolver para a planta sem deformar o logo. Exibir a marca desde a primeira pintura e reservar o pôster para o modo estático.
 - Ao voltar, redimensionar ou restaurar a aba, recompor o quadro pelo progresso atual. Nunca reiniciar por cima da leitura.
 - “Pular apresentação” deve ser âncora real para #servicos, com foco no título de destino. Sem WebGL ou com movimento reduzido, remover fixação e espaço extra.
 - Capturar 0%, 25%, 35%, 60%, 90% e 100% nos dois sentidos e observar continuidade. Evitar transformar uma fotografia plana em falsa geometria.

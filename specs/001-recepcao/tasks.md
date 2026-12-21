@@ -43,3 +43,5 @@ T001–T002 precedem as histórias. T003 e T004 podem avançar juntos. Após T00
 | SC-02 | T011, T015 |
 | SC-03 | T007, T017 |
 | SC-04 | T002, T008, T014, T016 |
+
+- [x] T030 [US2] Verificar marca no topo, retorno ao início e reserva do pôster para o modo estático.
