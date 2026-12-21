@@ -26,3 +26,15 @@ test("tema funciona com armazenamento bloqueado", async ({ page }) => {
   await expect(page.locator(".theme-toggle .sun")).toBeVisible();
   await expect(page.locator(".poster")).toHaveCSS("opacity", "1");
 });
+
+test("marca em marfim sem círculos apenas no tema escuro", async ({ page }) => {
+  await page.emulateMedia({ colorScheme: "dark", reducedMotion: "no-preference" });
+  await page.goto("/");
+  const marks = [page.locator(".logo img"), page.locator(".stage .signature")];
+  for (const mark of marks) {
+    await expect(mark).toHaveCSS("clip-path", "none");
+    await expect(mark).toHaveCSS("filter", /#marca-marfim/);
+  }
+  await page.getByRole("button", { name: "Ativar modo claro" }).click();
+  for (const mark of marks) await expect(mark).toHaveCSS("filter", "none");
+});

@@ -30,6 +30,21 @@
     <script type="module" src="/src/main.ts"></script>
   </head>
   <body class="sts">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <filter id="marca-marfim" color-interpolation-filters="sRGB">
+          <!-- No PNG, o canal verde vai de 28 (traço) a 241 (fundo).
+               Recuperar a cobertura do traço sem perder as bordas suaves. -->
+          <feColorMatrix in="SourceGraphic" result="tracos" values="
+            0 0 0 0 0
+            0 0 0 0 0
+            0 0 0 0 0
+            0 -1.19718 0 1.13145 0" />
+          <feFlood style="flood-color:var(--sts-marfim)" />
+          <feComposite in2="tracos" operator="in" />
+        </filter>
+      </defs>
+    </svg>
     <header>
       <a href="#inicio" class="logo" aria-label="Studio Thay Silva, início"
         ><img
