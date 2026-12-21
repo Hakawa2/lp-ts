@@ -1,27 +1,27 @@
 # Tarefas | 001
 
 ## Base
-- [ ] T001 Preparar package.json, tsconfig.json e vite.config.ts com scripts de tipos, build, Vitest e Playwright.
-- [ ] T002 Configurar perfis mobile, desktop e JavaScript desativado em playwright.config.ts.
+- [x] T001 Preparar package.json, tsconfig.json e vite.config.ts com scripts de tipos, build, Vitest e Playwright.
+- [x] T002 Configurar perfis mobile, desktop e JavaScript desativado em playwright.config.ts.
 
 ## US1 · Orçamento
-- [ ] T003 [P] [US1] Testar WhatsApp confirmado, e-mail alternativo, codificação e ausência de canal em tests/contact.test.ts.
-- [ ] T004 [P] [US1] Testar posição, toque, foco e navegação interceptada sem JS em tests/hero.spec.ts.
-- [ ] T005 [US1] Gerar destino estático com validação no build em src/contact.ts e vite.config.ts.
-- [ ] T006 [US1] Montar abertura, link, pôster e destinos de serviços e contato em index.html e src/styles/hero.scss.
-- [ ] T007 [US1] Registrar primeira medição e capturas no relatório specs/001-recepcao/results.md.
+- [x] T003 [P] [US1] Testar WhatsApp confirmado, e-mail alternativo, codificação e ausência de canal em tests/unit/contact.test.ts.
+- [x] T004 [P] [US1] Testar posição, toque, foco e navegação interceptada sem JS em tests/hero.spec.ts.
+- [x] T005 [US1] Gerar destino estático com validação no build em src/contact.ts e vite.config.ts.
+- [x] T006 [US1] Montar abertura, link, pôster e destinos de serviços e contato em index.html e src/styles/hero.scss.
+- [x] T007 [US1] Registrar primeira medição e capturas no relatório specs/001-recepcao/results.md.
 
 ## US3 · Acesso independente
-- [ ] T008 [US3] Cobrir teclado, movimento reduzido, carregamento tardio e falha de cena em tests/fallback.spec.ts.
-- [ ] T009 [US3] Implementar salto para serviços, recuperação e descarte em index.html e src/main.ts.
+- [x] T008 [US3] Cobrir teclado, movimento reduzido, carregamento tardio e falha de cena em tests/fallback.spec.ts.
+- [x] T009 [US3] Implementar salto para serviços, recuperação e descarte em index.html e src/main.ts.
 
 ## US2 · Recepção
-- [ ] T010 [P] [US2] Definir planta em metros e validar alinhamento dos volumes em src/scene/layout.ts e tests/layout.test.ts.
-- [ ] T011 [P] [US2] Validar e implementar interpolação reversível em tests/progress.test.ts e src/motion/progress.ts.
-- [ ] T012 [US2] Montar geometria, materiais, câmera e descarte em src/scene/index.ts.
-- [ ] T013 [US2] Conectar cena sob demanda e rolagem em src/main.ts. Testar reentrada e perda de contexto em tests/fallback.spec.ts.
-- [ ] T014 [US2] Manter o acesso compacto ao orçamento após a saída do CTA inicial em index.html e src/styles/hero.scss. Testar foco e sobreposição em tests/hero.spec.ts após T006 e antes de T015.
-- [ ] T015 [US2] Capturar os seis enquadramentos nos dois sentidos em tests/scene.spec.ts.
+- [x] T010 [P] [US2] Definir planta em metros e validar alinhamento dos volumes em src/scene/layout.ts e tests/unit/layout.test.ts.
+- [x] T011 [P] [US2] Validar e implementar interpolação reversível em tests/unit/progress.test.ts e src/motion/progress.ts.
+- [x] T012 [US2] Montar geometria, materiais, câmera e descarte em src/scene/index.ts.
+- [x] T013 [US2] Conectar cena sob demanda e rolagem em src/main.ts. Testar reentrada e perda de contexto em tests/fallback.spec.ts.
+- [x] T014 [US2] Manter o acesso compacto ao orçamento após a saída do CTA inicial em index.html e src/styles/hero.scss. Testar foco e sobreposição em tests/hero.spec.ts após T006 e antes de T015.
+- [x] T015 [US2] Capturar os seis enquadramentos nos dois sentidos em tests/scene.spec.ts.
 
 ## Acesso contínuo e aceite
 - [ ] T016 [US3] Após T013 e T014, testar o fluxo com leitor de tela, zoom e navegadores reais da matriz de docs/TASKS.md. Registrar os resultados em specs/001-recepcao/results.md.
