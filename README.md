@@ -4,7 +4,7 @@ Planejamento da landing page de reformas industriais e comerciais. Esta etapa pr
 
 ## Documentos
 
-[Produto](docs/PRD.md) · [Arquitetura](docs/ARCHITECTURE.md) · [Design](docs/DESIGN.md) · [Movimento](docs/MOTION.md) · [Desempenho](docs/PERFORMANCE.md) · [Backlog](docs/TASKS.md)
+[Produto](docs/PRD.md) · [Arquitetura](docs/ARCHITECTURE.md) · [Design](docs/DESIGN.md) · [Movimento](docs/MOTION.md) · [Desempenho](docs/PERFORMANCE.md) · [Aquisição e privacidade](docs/AQUISICAO.md) · [Backlog e aceite](docs/TASKS.md)
 
 ## Retomar no VS Code com Codex
 
