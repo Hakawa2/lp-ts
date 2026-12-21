@@ -44,4 +44,4 @@ Identifique a recepção como estudo conceitual. Apresente o refeitório industr
 
 ## Fluxo Spec Kit
 
-Consulte a [constituição](.specify/memory/constitution.md) e o [índice SDD](README.md). Na branch feature/sdd, a funcionalidade inicial fica em specs/001-recepcao. Se o ponteiro local estiver ausente, use o comando do README para selecioná-la. Confira o diretório resolvido antes de alterar arquivos. Mantenha as decisões gerais em docs/ e os critérios e tarefas da entrega em specs/. Use $speckit-analyze antes da implementação. Evite alterar arquivos gerados do kit para adaptar regras de produto.
+Consulte a [constituição](.specify/memory/constitution.md) e o [índice SDD](README.md). A funcionalidade inicial fica em specs/001-recepcao. Se o ponteiro local estiver ausente, use o comando do README para selecioná-la. Confira o diretório resolvido antes de alterar arquivos. Mantenha as decisões gerais em docs/ e os critérios e tarefas da entrega em specs/. Use $speckit-analyze antes da implementação. Evite alterar arquivos gerados do kit para adaptar regras de produto.
