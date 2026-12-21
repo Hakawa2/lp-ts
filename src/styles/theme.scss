@@ -60,3 +60,10 @@ button.theme-toggle {
   :focus-visible { outline-color: var(--accent); }
   .sts-quote:focus-visible { box-shadow: none; }
 }
+
+@media (pointer: fine) and (forced-colors: none) {
+  :root {
+    scrollbar-width: thin;
+    scrollbar-color: var(--accent, var(--sts-cobre)) var(--surface, var(--sts-marfim));
+  }
+}
