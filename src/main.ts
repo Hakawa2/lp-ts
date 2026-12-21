@@ -1,7 +1,9 @@
+import { currentYear } from "./year";
 import "./portfolio";
 import { clamp, layers, stops } from "./motion/progress";
 const get = <T extends HTMLElement = HTMLElement>(s: string) =>
   document.querySelector<T>(s)!;
+get("#copyright-year").textContent = currentYear();
 const story = get(".story"),
   hero = get(".hero"),
   stage = get(".stage"),
