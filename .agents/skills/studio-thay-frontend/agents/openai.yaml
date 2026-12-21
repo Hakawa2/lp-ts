@@ -1,0 +1,14 @@
+interface:
+  display_name: Studio Thay · Front-end
+  short_description: Implemente a LP em Vite, TypeScript e SCSS
+  default_prompt: Use $studio-thay-frontend na landing page do Studio Thay Silva.
+    Implemente a LP em Vite, TypeScript e SCSS.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

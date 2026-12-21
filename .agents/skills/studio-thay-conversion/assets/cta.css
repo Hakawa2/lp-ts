@@ -1,0 +1,20 @@
+.sts-quote {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  z-index:2;
+  box-sizing:border-box;
+  min-height:3.25rem;
+  min-height:max(48px,3.25rem);
+  padding:.85rem 1.4rem;
+  gap:1rem;
+  background:var(--sts-cobre,#895034);
+  color:var(--sts-marfim,#f2f1ee);
+  font:600 1rem/1.35 var(--sts-texto,Arial,sans-serif);
+  text-decoration:none;
+  border-radius:4px;
+}
+.sts-quote::after {content:""; width:.5em; height:.5em; border:solid currentColor; border-width:1.5px 1.5px 0 0; transform:rotate(45deg)}
+.sts-quote:hover,.sts-quote:active {background:var(--sts-cafe,#311c0b)}
+.sts-quote:focus-visible {outline:3px solid #311c0b;outline-offset:3px;box-shadow:0 0 0 3px #f2f1ee}

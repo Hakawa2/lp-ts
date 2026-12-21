@@ -1,0 +1,15 @@
+interface:
+  display_name: Studio Thay Silva · Identidade visual
+  short_description: Aplique a marca em sites, anúncios e apresentações
+  default_prompt: Use $studio-thay-brand para aplicar a identidade do Studio Thay
+    Silva à minha peça.
+  brand_color: '#311C0B'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

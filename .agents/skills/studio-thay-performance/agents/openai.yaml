@@ -1,0 +1,14 @@
+interface:
+  display_name: Studio Thay · Desempenho
+  short_description: Meça carregamento e fluidez da experiência 3D
+  default_prompt: Use $studio-thay-performance na landing page do Studio Thay Silva.
+    Meça carregamento e fluidez da experiência 3D.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

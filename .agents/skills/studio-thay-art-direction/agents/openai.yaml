@@ -1,0 +1,14 @@
+interface:
+  display_name: Studio Thay · Direção de arte
+  short_description: Defina composição, luz e hierarquia da recepção
+  default_prompt: Use $studio-thay-art-direction na landing page do Studio Thay Silva.
+    Defina composição, luz e hierarquia da recepção.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
