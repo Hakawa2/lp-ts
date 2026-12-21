@@ -89,3 +89,19 @@ dialog.viewer {
   .viewer img { animation: reveal .28s ease; }
   @keyframes reveal { from { opacity: .35; } }
 }
+
+#refeitorio { scroll-margin-top: calc(var(--bar) + 24px); }
+.portfolio .work-note {
+  max-width: 62ch;
+  margin: 0 0 1.5em;
+  color: #645449;
+}
+.prints.dining:has(> :nth-child(3)) {
+  grid-template-columns: 4fr 2.25fr 4fr;
+  a:first-child span, span { aspect-ratio: 4/3; }
+  a:nth-child(2) span { aspect-ratio: 3/4; }
+  @media (max-width: 800px) {
+    grid-template-columns: 1fr;
+    a:nth-child(2) span { aspect-ratio: 4/3; }
+  }
+}

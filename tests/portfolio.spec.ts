@@ -45,3 +45,16 @@ test("a falha de uma foto não impede avançar", async ({ page }) => {
   await page.getByRole("button", { name: /Fechar/ }).click();
   await expect(page.locator("dialog")).toBeHidden();
 });
+
+test("refeitório industrial reúne três ambientes na mesma obra", async ({ page }) => {
+  await page.goto("/#refeitorio");
+  const group = page.getByRole("group", { name: "Refeitório industrial" });
+  await expect(group.getByRole("link")).toHaveCount(3);
+  await group.getByRole("link", { name: /Distribuição/ }).click();
+  for (const label of ["Distribuição", "Cozinha", "Salão de refeições"]) {
+    await expect(page.locator(".controls span")).toContainText(label);
+    await expect.poll(() => page.locator(".slide img").evaluate(el =>
+      (el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+    await page.keyboard.press("ArrowRight");
+  }
+});
