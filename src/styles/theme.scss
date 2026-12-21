@@ -39,8 +39,7 @@ button.theme-toggle {
     .sun { display: inline; }
     &:hover { background: #efb6881a; }
   }
-  .logo img { transform: scale(1.1); clip-path: circle(37%); }
-  .stage .signature { clip-path: circle(34% at center); }
+  .logo img, .stage .signature { filter: url("#marca-marfim"); }
   .stage .outline path { stroke: var(--accent); }
   .services { background: #2c231e; }
   .rail, .skip span { border-color: var(--rule); }
