@@ -19,13 +19,17 @@ test("seis etapas, retorno e repouso", async ({ page }, info) => {
           ),
         p,
       );
-      if (p === 0.6)
+      if (p === 0) {
+        await expect(page.locator(".signature")).toHaveCSS("opacity", "1");
+        await expect(page.locator(".poster")).toHaveCSS("opacity", "0");
+        await expect(page.locator(".steps button").first()).toHaveAttribute("aria-current", "true");
+      }
+      if (p === 0.6 || p === 1)
         await expect(page.locator("canvas")).toHaveCSS("opacity", "1");
       await page.waitForTimeout(120);
       await page.screenshot({ path: info.outputPath(direction + p + ".png") });
     }
   }
-  await expect(page.locator(".poster")).toHaveCSS("opacity", "1");
   await page.locator(".steps button").last().click();
   await expect(page.locator("canvas")).toHaveCSS("opacity", "1");
 });

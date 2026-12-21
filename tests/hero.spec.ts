@@ -1,6 +1,8 @@
 import { expect, test } from "@playwright/test";
-test("orçamento visível e acionável", async ({ page, hasTouch }) => {
+test("orçamento visível e acionável", async ({ page, hasTouch, javaScriptEnabled }) => {
   await page.goto("/");
+  if (javaScriptEnabled === false)
+    await expect(page.locator(".poster")).toHaveCSS("opacity", "1");
   const cta = page.locator(".intro a");
   await expect(cta).toBeInViewport({ ratio: 1 });
   expect((await cta.boundingBox())!.height).toBeGreaterThanOrEqual(48);

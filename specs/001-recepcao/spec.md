@@ -15,7 +15,7 @@ Como comprador que chegou pelo anúncio, quero entender a oferta e acessar o con
 
 Como responsável por obras, quero acompanhar o espaço do traço inicial ao balcão e entender que é um conceito.
 
-- FR-03. Identificar a recepção autoral de 44 m² como estudo conceitual. Percorrer identidade, transformação, projeto, construção, imersão e realização em ambos os sentidos.
+- FR-03. Identificar a recepção autoral de 44 m² como estudo conceitual. Percorrer identidade, transformação, projeto, construção, imersão e realização em ambos os sentidos. Na abertura animada, exibir a marca desde o primeiro quadro e ao voltar ao topo. Reservar a recepção pronta para o fim da sequência.
 - FR-04. Preservar acesso ao orçamento durante a cena e liberar a leitura nos serviços sem espera. Não cobrir conteúdo ou foco com o acesso persistente.
 
 **Aceite.** Dada uma cena ativa, quando avanço e volto ao mesmo marco, então recupero o enquadramento sem reiniciar a apresentação. Quando termino, então vejo a marca na parede e sigo aos serviços sem salto. Quando a ação inicial sai de vista, então há contato compacto acessível.
