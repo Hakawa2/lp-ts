@@ -1,6 +1,15 @@
 # Studio Thay Silva · LP
 
-Planejamento da landing page de reformas industriais e comerciais. Esta etapa prepara as especificações e o fluxo de trabalho. O aplicativo ainda não foi implementado.
+Abertura da LP do Studio Thay Silva, com orçamento em HTML, planta e recepção conceitual em Three.js. A entrega 001 inclui destinos básicos de serviços e contato. O restante do MVP está no [PRD](docs/PRD.md).
+
+## Desenvolvimento
+
+1. Use Node 22.12+ e rode `npm ci`.
+2. Copie `.env.example` para `.env.local`. Configure `STUDIO_WHATSAPP` com o contato confirmado ou `STUDIO_EMAIL` para usar a seção de contato por e-mail. Para testes isolados use `STUDIO_EMAIL=teste@example.org`. O destino será público no HTML gerado. Sem configuração o build falha.
+3. Rode `npm run dev` ou `npm run build` e `npm run preview`. O build verifica os tipos e grava em `dist/`.
+4. Rode `npm test` e, após o build, `npx playwright install chromium` e `npm run test:e2e`. Para um Chromium local defina `CHROMIUM_PATH`. As capturas ficam em `test-results/`.
+
+[Prévias e medições da primeira dobra](specs/001-recepcao/results.md)
 
 ## Documentos
 
