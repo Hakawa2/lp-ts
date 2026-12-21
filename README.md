@@ -18,7 +18,7 @@ Abertura da LP do Studio Thay Silva, com orçamento em HTML, planta e recepção
    Se aparecerem duas publicações para o mesmo merge (a da LP e `pages build and deployment` com Jekyll), confira [a origem do Pages](https://github.com/Hakawa2/lp-ts/settings/pages). A opção `Deploy from a branch` pode sobrescrever o conteúdo de `dist/` com arquivos de desenvolvimento. Selecione `GitHub Actions` e mantenha o workflow existente. Confira no próximo merge que só ele publicou.
 3. Cada push na `main`, inclusive um merge, executa os testes unitários, a verificação de tipos e o build. Só o conteúdo de `dist/` segue para o Pages. Para repetir, abra **Actions → Publicar LP no GitHub Pages → Run workflow** na `main`. Repita também após alterar variáveis sem fazer um commit.
 
-A [prévia](https://hakawa2.github.io/lp-ts/) é pública. Durante a validação, o workflow adiciona `noindex,nofollow` ao HTML. Remova essa etapa de indexação antes do lançamento comercial. A branch `gh-pages` contém o build manual anterior e deixa de ser usada quando a origem mudar.
+A [prévia](https://hakawa2.github.io/lp-ts/) é pública. Durante a validação, o workflow adiciona `noindex,nofollow` ao HTML. Mantenha esse bloqueio na prévia. A Cloudflare publica o build original de Vite sem a alteração do GitHub Pages. A branch `gh-pages` contém o build manual anterior e deixa de ser usada quando a origem mudar.
 
 ## Documentos
 
@@ -47,3 +47,10 @@ Garantir que o terminal usado pelo Codex também reconhece python3 ou usar pytho
 No Codex, pedir **$speckit-analyze** para revisar consistência antes de **$speckit-implement**. Não recriar a especificação 001 para dar continuidade ao trabalho. Para uma funcionalidade nova usar **$speckit-specify**, **$speckit-clarify** quando necessário, **$speckit-plan** e **$speckit-tasks**.
 
 Para manutenção opcional da CLI usar `uv tool install specify-cli==1.5.1`. Preservar a [licença](.specify/LICENSE) do kit e revisar diferenças ao atualizar.
+
+## Indexação do domínio oficial
+
+1. Vincule o Worker ao domínio studiothaysilva.com.br após a ativação do DNS. Redirecione www para o endereço sem www na Cloudflare, preservando caminho e parâmetros.
+2. Confira HTTP 200 em /, /robots.txt, /sitemap.xml e /obras/distribuicao.webp. Verifique no HTML e nos cabeçalhos se há noindex, inclusive em X-Robots-Tag. O canonical deve ser https://studiothaysilva.com.br/.
+3. No Google Search Console, verifique a propriedade do domínio pelo TXT fornecido pelo Google. Envie https://studiothaysilva.com.br/sitemap.xml e teste a URL publicada antes de solicitar indexação.
+4. Confira se o Perfil da Empresa aponta para o domínio oficial, com os serviços e as áreas atendidas. Acompanhe consultas, impressões e cliques de Campinas e Sousas no Search Console.
