@@ -1,3 +1,4 @@
+@use "./portfolio";
 @use "@fontsource/cormorant-garamond/latin-500.css";
 @use "@fontsource/cormorant-garamond/latin-500-italic.css";
 @use "../../.agents/skills/studio-thay-brand/assets/brand.css";
@@ -225,7 +226,7 @@ button {
   border: 0;
   color: #645449;
 }
-button:before {
+.steps button:before {
   counter-increment: steps;
   content: "0" counter(steps);
   margin-right: 0.5em;
@@ -386,6 +387,7 @@ footer .sts-quote:hover {
     padding: 0 0 6px;
   }
 }
+.prints b::after,
 .top-contact span,
 .sts-quote::after {
   content: "";
