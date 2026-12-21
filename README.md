@@ -15,6 +15,7 @@ Abertura da LP do Studio Thay Silva, com orçamento em HTML, planta e recepção
 
 1. Em **Settings → Secrets and variables → Actions → Variables**, crie a variável de repositório `STUDIO_EMAIL` com o e-mail público de atendimento. Quando o WhatsApp for confirmado, configure `STUDIO_WHATSAPP` com 55, DDD e número, apenas dígitos. Ele tem prioridade. O build exige pelo menos um dos canais válidos.
 2. Em **Settings → Pages → Build and deployment → Source**, escolha **GitHub Actions**.
+   Se aparecerem duas publicações para o mesmo merge (a da LP e `pages build and deployment` com Jekyll), confira [a origem do Pages](https://github.com/Hakawa2/lp-ts/settings/pages). A opção `Deploy from a branch` pode sobrescrever o conteúdo de `dist/` com arquivos de desenvolvimento. Selecione `GitHub Actions` e mantenha o workflow existente. Confira no próximo merge que só ele publicou.
 3. Cada push na `main`, inclusive um merge, executa os testes unitários, a verificação de tipos e o build. Só o conteúdo de `dist/` segue para o Pages. Para repetir, abra **Actions → Publicar LP no GitHub Pages → Run workflow** na `main`. Repita também após alterar variáveis sem fazer um commit.
 
 A [prévia](https://hakawa2.github.io/lp-ts/) é pública. Durante a validação, o workflow adiciona `noindex,nofollow` ao HTML. Remova essa etapa de indexação antes do lançamento comercial. A branch `gh-pages` contém o build manual anterior e deixa de ser usada quando a origem mudar.
