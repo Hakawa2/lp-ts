@@ -1,3 +1,4 @@
+import "./theme";
 import { currentYear } from "./year";
 import "./portfolio";
 import { clamp, layers, stops } from "./motion/progress";

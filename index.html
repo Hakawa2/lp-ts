@@ -11,6 +11,21 @@
       content="Studio Thay Silva em Campinas. Reformas industriais e comerciais, marmoraria e marcenaria sob medida. Solicite um orçamento."
     />
     <meta name="theme-color" content="#f2f1ee" />
+    <script>
+      // Escolher antes da primeira pintura, inclusive ao recarregar.
+      (() => {
+        let theme;
+        try {
+          theme = localStorage.getItem("sts-theme");
+        } catch {}
+        const root = document.documentElement;
+        if (theme === "dark" || theme === "light") {
+          root.dataset.preference = theme;
+        }
+        root.dataset.theme = root.dataset.preference ||
+          (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      })();
+    </script>
     <link rel="stylesheet" href="/src/styles/hero.scss" />
     <script type="module" src="/src/main.ts"></script>
   </head>
@@ -28,9 +43,21 @@
         ><a href="#obras">Obras</a
         ><a href="#orcamento">Contato</a>
       </nav>
-      <a class="top-contact" href="__START__"
-        >Fale conosco <span aria-hidden="true"></span
-      ></a>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" hidden aria-label="Ativar modo escuro">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21"
+            fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path class="moon" d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z" />
+            <g class="sun">
+              <circle cx="12" cy="12" r="4.4" />
+              <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.1 2.1m11.4 11.4 2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" />
+            </g>
+          </svg>
+        </button>
+        <a class="top-contact" href="__START__"
+          >Fale conosco <span aria-hidden="true"></span
+        ></a>
+      </div>
     </header>
     <main>
       <section class="story" id="inicio" aria-labelledby="titulo">
