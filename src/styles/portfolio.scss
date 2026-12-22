@@ -105,3 +105,21 @@ dialog.viewer {
     a:nth-child(2) span { aspect-ratio: 4/3; }
   }
 }
+
+#marmoraria { scroll-margin-top: calc(var(--bar) + 24px); }
+.prints.stone {
+  align-items: center;
+  justify-content: center;
+  grid-template-columns: minmax(0, 32rem) minmax(0, 32rem);
+  gap: clamp(24px, 7vw, 120px);
+  h4 {
+    font: 500 clamp(2.5rem, 4.6vw, 4.5rem)/1 var(--sts-titulo);
+    margin: 0 0 .4em;
+  }
+  .work-note { margin: 0; }
+  span { aspect-ratio: 3/4; }
+  @media (max-width: 800px) {
+    grid-template-columns: minmax(0, 32rem);
+    gap: 20px;
+  }
+}

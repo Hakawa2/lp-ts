@@ -58,3 +58,18 @@ test("refeitório industrial reúne três ambientes na mesma obra", async ({ pag
     await page.keyboard.press("ArrowRight");
   }
 });
+
+test("marmoraria mostra o nicho inteiro e permite ampliar a foto", async ({ page, hasTouch }) => {
+  await page.goto("/#marmoraria");
+  const link = page.getByRole("group", { name: "Marmoraria" }).getByRole("link");
+  const photo = link.locator("img");
+  await photo.scrollIntoViewIfNeeded();
+  await expect.poll(() => photo.evaluate(img => (img as HTMLImageElement).naturalWidth)).toBe(960);
+  const box = (await photo.boundingBox())!;
+  expect(box.width / box.height).toBeCloseTo(0.75, 2);
+  if (hasTouch) await link.tap();
+  else await link.press("Enter");
+  await expect(page.locator(".slide img")).toHaveAttribute("src", /banheiro-nicho.webp$/);
+  await page.keyboard.press("Escape");
+  await expect(link).toBeFocused();
+});
