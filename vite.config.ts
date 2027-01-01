@@ -1,3 +1,4 @@
+import { institutional, inputs } from "./institutional";
 import { currentYear } from "./src/year";
 import { defineConfig, loadEnv } from "vite";
 import { contact } from "./src/contact";
@@ -5,7 +6,9 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "STUDIO_");
   return {
     base: "./",
+    build: { rollupOptions: { input: inputs } },
     plugins: [
+      institutional(),
       {
         name: "studio-contact",
         transformIndexHtml(html) {

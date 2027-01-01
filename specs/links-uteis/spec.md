@@ -1,0 +1,1 @@
+Rodapé acessível em todas as páginas. Ler os sete conteúdos sem JS e acessar o e-mail comercial com OMBUDSMAN para relatos. Diferenciar pedidos LGPD. Não coletar relatos no site nem prometer anonimato. Preservar orçamento e tema.
